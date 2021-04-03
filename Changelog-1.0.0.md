@@ -1,0 +1,4 @@
+- Minecraft chat is sent to Discord chat and Discord chat is sent to Minecraft chat
+- Discord user, group and channels are shown with their names and not only as numbers.
+- Minecraft Commands Say and Me modified. Their sending der message now to Discord too.
+- Discord Commands for Seed, Time, Gamerules, Help, Online player list, TPS, difficulty and server side installed mods added
