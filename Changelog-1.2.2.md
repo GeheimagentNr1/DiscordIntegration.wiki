@@ -1,0 +1,1 @@
+- Bugfix: Server hangs up on start, because of an old JDA (Java Discord API) version.
