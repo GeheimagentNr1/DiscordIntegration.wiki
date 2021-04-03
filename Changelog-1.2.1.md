@@ -1,0 +1,1 @@
+- Bugfix: messages/command were received/execute 2 times and message were send 2 times from Discord to Minecraft
