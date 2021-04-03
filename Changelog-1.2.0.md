@@ -1,0 +1,1 @@
+- Added a config option "active", that defines, if the Discord Integration mod is active or not.
