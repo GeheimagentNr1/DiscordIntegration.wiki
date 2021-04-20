@@ -8,3 +8,4 @@
 It can be configured prefixes of other bots, so command messages for other bots are not sent to the Minecraft chat.
 - Commands can now be configured in the config, the default commands are added to the config too.  
 The command in the config can be en/disabled.
+- Bugfix: Fix Exception, if an entity with ?, + or * in it custom name.
