@@ -1,8 +1,8 @@
 [[Home]] (Overview)  
 
 ## Versions
-* [[1.X.X]] (Current)
-* [[2.X.X]] (Future)
+* [[1.X.X]]
+* [[2.X.X]] (Current)
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
@@ -11,6 +11,6 @@
 * [[1.2.0|Changelog 1.2.0]]
 * [[1.2.1|Changelog 1.2.1]]
 * [[1.2.2|Changelog 1.2.2]]
-* [[2.0.0|Changelog 2.0.0]] (Not Released)
+* [[2.0.0|Changelog 2.0.0]]
 
 [Download](https://www.curseforge.com/minecraft/mc-mods/discord-integration/files)
