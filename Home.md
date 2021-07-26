@@ -5,7 +5,8 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dis
 
 ## Versions
 * [[1.X.X]]
-* [[2.X.X]] (Current)
+* [[2.0.X]]
+* [[2.1.X]] (Current)
 
 ## Support
 Support                   | Supported Minecraft Versions
@@ -23,3 +24,4 @@ End of Support            |
 * [[1.2.1|Changelog 1.2.1]]
 * [[1.2.2|Changelog 1.2.2]]
 * [[2.0.0|Changelog 2.0.0]]
+* [[2.1.0|Changelog 2.1.0]]
