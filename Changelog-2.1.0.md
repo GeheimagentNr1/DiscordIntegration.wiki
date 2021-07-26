@@ -1,0 +1,9 @@
+- Added enabled/disabled and custom message config options for the messages:
+  - server_started
+  - server_stopped
+  - server_crashed
+  - player_joined
+  - player_left
+  - player_died
+  - tamed_mob_died
+  - player_got_advancement
