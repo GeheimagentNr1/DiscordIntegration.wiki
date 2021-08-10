@@ -1,0 +1,1 @@
+- Messages of canceled ServerChatEvents will now not be sent to the Discord chat.
