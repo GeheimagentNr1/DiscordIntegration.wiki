@@ -12,9 +12,9 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dis
 ## Support
 Support                   | Supported Minecraft Versions
 ------------------------- | ----------------------------
-New Development and Fixes | 1.18
+New Development and Fixes | 1.18.1
 Bug Fixes                 | 1.17.1
-Critical Bug Fixes        | 1.16.5
+Critical Bug Fixes        | 1.16.5, 1.18
 End of Support            | 1.14.X-1.15.X, 1.16.1-1.16.4
 
 ## Changelogs
