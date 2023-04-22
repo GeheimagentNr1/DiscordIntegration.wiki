@@ -1,7 +1,7 @@
 Welcome to the Discord Integration wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/discord-integration).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/discord-integration) and [Modrinth](https://modrinth.com/mod/discord-integration-(di)).  
 
 ## Versions
 * [[1.X.X]]
