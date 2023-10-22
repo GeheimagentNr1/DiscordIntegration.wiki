@@ -8,6 +8,7 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dis
 * [[2.0.X]]
 * [[2.1.X]]
 * [[2.2.X]] (Current)
+* [[3.X.X]] (Future)
 
 ## Support
 Support                   | Supported Minecraft Versions
