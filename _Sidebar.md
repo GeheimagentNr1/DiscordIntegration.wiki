@@ -4,8 +4,8 @@
 * [[1.X.X]]
 * [[2.0.X]]
 * [[2.1.X]]
-* [[2.2.X]] (Current)
-* [[3.X.X]] (Future)
+* [[2.2.X]]
+* [[3.X.X]] (Current)
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
