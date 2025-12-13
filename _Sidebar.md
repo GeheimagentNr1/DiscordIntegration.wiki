@@ -6,6 +6,7 @@
 * [[2.1.X]]
 * [[2.2.X]]
 * [[3.X.X]] (Current)
+* [[4.X.X]] (Current)
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
@@ -23,5 +24,6 @@
 * [[2.2.3|Changelog 2.2.3]]
 * [[3.0.0|Changelog 3.0.0]]
 * [[3.0.1|Changelog 3.0.1]]
+* [[4.0.0|Changelog 4.0.0]]
 
 [Download](https://www.curseforge.com/minecraft/mc-mods/discord-integration/files)
