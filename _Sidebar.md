@@ -5,7 +5,7 @@
 * [[2.0.X]]
 * [[2.1.X]]
 * [[2.2.X]]
-* [[3.X.X]] (Current)
+* [[3.X.X]]
 * [[4.X.X]] (Current)
 
 ## Changelogs
