@@ -8,7 +8,8 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dis
 * [[2.0.X]]
 * [[2.1.X]]
 * [[2.2.X]]
-* [[3.X.X]] (Current)
+* [[3.X.X]]
+* [[4.X.X]] (Current)
 
 ## Support
 ![Supported Versions Image](https://github.com/GeheimagentNr1/Online_Mod_Data/blob/master/Supported_Versions.png)  
@@ -31,3 +32,4 @@ You can find a text version [here](https://github.com/GeheimagentNr1/Online_Mod_
 * [[2.2.3|Changelog 2.2.3]]
 * [[3.0.0|Changelog 3.0.0]]
 * [[3.0.1|Changelog 3.0.1]]
+* [[4.0.0|Changelog 4.0.0]]
