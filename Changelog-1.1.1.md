@@ -1,0 +1,2 @@
+Minecraft 1.16.2 only (same change as [[1.2.1|Changelog 1.2.1]] for the other Minecraft versions):
+- Bugfix: messages/command were received/execute 2 times and message were send 2 times from Discord to Minecraft
