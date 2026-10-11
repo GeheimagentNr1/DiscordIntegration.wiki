@@ -22,8 +22,14 @@
 * [[2.2.1|Changelog 2.2.1]]
 * [[2.2.2|Changelog 2.2.2]]
 * [[2.2.3|Changelog 2.2.3]]
+* [[2.3.0|Changelog 2.3.0]]
 * [[3.0.0|Changelog 3.0.0]]
 * [[3.0.1|Changelog 3.0.1]]
+* [[3.2.0|Changelog 3.2.0]]
 * [[4.0.0|Changelog 4.0.0]]
+* [[4.0.1|Changelog 4.0.1]]
+* [[4.0.2|Changelog 4.0.2]]
+* [[4.0.3|Changelog 4.0.3]]
+* [[4.0.4|Changelog 4.0.4]]
 
 [Download](https://www.curseforge.com/minecraft/mc-mods/discord-integration/files)

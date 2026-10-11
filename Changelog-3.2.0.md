@@ -1,0 +1,16 @@
+- Update the Discord library JDA to version 6
+- Fix messages from Discord arriving empty in Minecraft (the Message Content intent is now requested, it has to be enabled for the bot in the Discord Developer Portal) (Minecraft 1.18.1, 1.18.2, 1.19.2, 1.19.4, 1.20.1 only)
+- Fix messages of other bots not being transmitted to Minecraft (transmit_bot_messages)
+- Make "/discord linkings" only available for admins (permission level 3) in game: "/discord linkings link|unlink <player> <discordMemberId>" could be used without operator permission, "/discord linkings link|unlink <player>" without a Discord ID still works for commands sent from Discord
+- Fix Discord users being able to inject own text component elements (for example click events running commands) into the Minecraft chat, if chat.use_raw_message_format_discord_to_minecraft is enabled
+- Add a warning on startup, if whitelist.single_linking_management_role_id lets every member (de)activate linkings (@everyone role or same role as whitelist.role_id) or is no role of the Discord server (Minecraft 1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1 only)
+- Fix the server not stopping, if Discord does not shut down in time (Minecraft 1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1 only)
+
+Minecraft 1.20.1 only (update from 2.2.3, includes the changes of [[3.0.0|Changelog 3.0.0]]):
+- IMPORTANT: The config structure has been changed and is not compatible with older versions.
+- New whitelist feature with "Only linking", "Role", "Single Link Management" and "Role" + "Single Link Management" features. Details in the [Wiki](https://github.com/GeheimagentNr1/DiscordIntegration/wiki/3.X.X#whitelist)
+- New management channel which shows important Minecraft admin/mod information, for example about the whitelist.
+- All messages are now highly customizable. Details in the [Wiki](https://github.com/GeheimagentNr1/DiscordIntegration/wiki/3.X.X#server-config)
+- Server chat messages can now be disabled from being shown in the Discord chat channel.
+- New "management_command" flag for the config, to decide, if only users with the Discord management role can use a command.
+- Customizable Discord Presence, to show an activity message for the Discord bot, for example with the number of players online on the Minecraft server.
