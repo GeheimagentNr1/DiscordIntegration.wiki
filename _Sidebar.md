@@ -33,5 +33,6 @@
 * [[4.0.2|Changelog 4.0.2]]
 * [[4.0.3|Changelog 4.0.3]]
 * [[4.0.4|Changelog 4.0.4]]
+* [[4.0.5|Changelog 4.0.5]]
 
 [Download](https://www.curseforge.com/minecraft/mc-mods/discord-integration/files)
